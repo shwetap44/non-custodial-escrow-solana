@@ -1,0 +1,9 @@
+.anchor
+.DS_Store
+target
+**/*.rs.bk
+node_modules
+test-ledger
+.yarn
+solana-release-aarch64-apple-darwin.tar.gz
+solana-rust-aarch64-apple-darwin.tar.xz

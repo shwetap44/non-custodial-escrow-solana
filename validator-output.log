@@ -1,0 +1,13 @@
+[2025-08-31T17:56:29.745685222Z INFO  solana_test_validator] solana-validator 1.18.17 (src:b685182a; feat:4215500110, client:SolanaLabs)
+[2025-08-31T17:56:29.746497555Z INFO  solana_test_validator] Starting validator with: ArgsOs {
+        inner: [
+            "solana-test-validator",
+            "--bind-address",
+            "0.0.0.0",
+            "--ledger",
+            ".anchor/test-ledger",
+            "--log",
+        ],
+    }
+[2025-08-31T17:56:29.747463888Z WARN  solana_perf] CUDA is disabled
+[2025-08-31T17:56:29.747597347Z ERROR solana_perf] Incompatible CPU detected: missing AVX support. Please build from source on the target
